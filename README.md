@@ -23,7 +23,7 @@ Proyecto de titulación · Fotografías intraorales
 ### 🩻 Lesiones periapicales y dientes impactados en radiografías panorámicas: YOLO11n vs YOLO26n
 Artículo publicado en *Revista Veritas de Difusão Científica*, 7(3)
 - Comparación de dos arquitecturas YOLO ligeras
-- 📄 DOI: 10.61616/rvdc.v7i3.1984](https://doi.org/10.61616/rvdc.v7i3.1984)
+- 📄 DOI: [10.61616/rvdc.v7i3.1984](https://doi.org/10.61616/rvdc.v7i3.1984)
 - 🔗 Código: https://github.com/comcli26/dentex-yolo11n-vs-yolo26n.git
  
 ---
