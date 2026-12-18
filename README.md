@@ -1,6 +1,7 @@
 # Hola, soy Gustavo Muñoz 👋
  
 **Estudiante de Tecnologías de la Información (Universidad Técnica de Machala) · IA aplicada y visión por computador**
+
 📍 Machala, El Oro, Ecuador · 📧 gemv71@hotmail.com
  
 Trabajo con modelos de **detección y segmentación de imágenes con YOLO**, cubriendo el ciclo completo: preparación y verificación de datos, entrenamiento, evaluación y publicación reproducible de resultados. Coautor de tres artículos científicos (IA en imágenes odontológicas y seguridad de redes).
