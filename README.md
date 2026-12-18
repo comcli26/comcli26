@@ -18,7 +18,8 @@ Proyecto de titulación · Fotografías intraorales
 - Detección de dientes con caries visibles (1664 imágenes): **YOLO26m-det, mAP@50 = 0,927 · recall = 0,915**
 - Verificación de datos por participante/sesión y deduplicación para evitar fuga de información entre train/val/test
 - Metodología CRISP-DM · Roboflow · Albumentations · Ultralytics · Google Colab (T4)
-- 🔗 Código: https://github.com/comcli26/two-stage-yolo26-dental-pipeline.git · 📦 Zenodo: https://doi.org/10.5281/zenodo.21839960
+- 🔗 Código: https://github.com/comcli26/two-stage-yolo26-dental-pipeline.git
+- 📦 Zenodo: https://doi.org/10.5281/zenodo.21839960
  
 ### 🩻 Lesiones periapicales y dientes impactados en radiografías panorámicas: YOLO11n vs YOLO26n
 Artículo publicado en *Revista Veritas de Difusão Científica*, 7(3)
